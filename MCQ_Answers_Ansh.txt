@@ -1,0 +1,13 @@
+MCQ Answers - Ansh SmartCampus
+
+1. Collections Design:
+Answer: B (HashMap<Student, ArrayList<Course>>)
+
+2. Exception Handling:
+Answer: C (Custom Exception)
+
+3. Multithreading:
+Answer: B (Synchronized / Thread-safe)
+
+4. OOP Concept:
+Answer: B (Interface)
